@@ -1,0 +1,6 @@
+{
+  "name": "Alex Shreesh Music Studio",
+  "description": "Official animated studio website and automated showcase deck for Alex Shreesh Music Studio (AKA ALEX) featuring music releases, VFX, short-form video, ad design, YouTube and Spotify links, and production roadmap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
